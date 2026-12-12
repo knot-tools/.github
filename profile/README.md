@@ -26,7 +26,7 @@
 [![Tests](https://img.shields.io/badge/tests-PHPUnit_·_Vitest_·_Playwright-EC4899?style=flat-square)](#-reliability--quality)
 [![Style](https://img.shields.io/badge/style-PSR--12-1F2937?style=flat-square)](https://www.php-fig.org/psr/psr-12/)
 [![Licence](https://img.shields.io/badge/Knot%20Core-GPL--3.0-EC4899?style=flat-square)](#-licence)
-[![Brand](https://img.shields.io/badge/Knot%20Tools-™-8B5CF6?style=flat-square)](#-trademark)
+[![Brand](https://img.shields.io/badge/Knot%20Tools-®-8B5CF6?style=flat-square)](#-trademark)
 
 </div>
 
@@ -34,7 +34,7 @@
 
 ## 🧰 What we build
 
-A small family of products that turn **Dolibarr** into a real automation platform. **Knot Tools™** is the brand and the umbrella for everything below.
+A small family of products that turn **Dolibarr** into a real automation platform. **Knot Tools®** is the brand and the umbrella for everything below.
 
 <table>
 <tr>
@@ -48,6 +48,16 @@ The visual workflow editor that lives inside Dolibarr. Drag-and-drop canvas, nat
 </td>
 <td width="50%" valign="top">
 
+### 🪵 &nbsp; Knot Carpenter
+Timber framing software in the browser.
+
+**Free beta** — **[knot.tools/carpenter](https://knot.tools/carpenter/)**.
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
 ### 🧩 &nbsp; Knot Pro Pack
 Premium connectors that extend the Core palette: outbound HTTP, SaaS APIs (Stripe, Google Workspace, Shopify, …), AI chat nodes including local **Ollama**, SFTP, Telegram, multi-channel alert fan-out.
 
@@ -56,22 +66,12 @@ Plugged in via the public extension manifest, **signed and version-pinned**.
 **Commercial extension** — purchase and signed delivery via **[license.knot.tools](https://license.knot.tools)** · overview on **[knot.tools/pro-pack](https://knot.tools/pro-pack/)**.
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🚚 &nbsp; Knot Migration
 A migration assistant for Dolibarr instances coming from older versions or from other ERPs. Schema mapping, dry-run with diff, idempotent transfers, audit trail.
 
 **Commercial extension** for Dolibarr upgrades — purchase via **[license.knot.tools](https://license.knot.tools)** · overview on **[knot.tools/migration](https://knot.tools/migration/)**.
-
-</td>
-<td width="50%" valign="top">
-
-### 🌐 &nbsp; knot.tools
-The product website — **Knot Core** download, extension beta signup, documentation links.
-
-Sober, no tracker, no cookie. Reach us at **`contact@knot.tools`** *(human reply, not an autoresponder)*.
 
 </td>
 </tr>
@@ -186,7 +186,7 @@ Release manifests for the Pro Pack are **Ed25519-signed** and pinned by the Core
 
 🧩 &nbsp; **Pro Pack** and **Migration** are commercial extensions (PolyForm Shield) in **private beta** — access via **[knot.tools/beta](https://knot.tools/beta/)**, purchase via **[license.knot.tools](https://license.knot.tools)**.
 
-📜 &nbsp; **Knot Tools™** is a trademark of Sébastien Audel. The product module is referred to simply as **Knot** in technical contexts and **Knot Core** in distribution contexts; the umbrella brand is **Knot Tools**.
+📜 &nbsp; **Knot Tools®** is a trademark of Sébastien Audel. The product module is referred to simply as **Knot** in technical contexts and **Knot Core** in distribution contexts; the umbrella brand is **Knot Tools**.
 
 ---
 
@@ -205,7 +205,7 @@ Release manifests for the Pro Pack are **Ed25519-signed** and pinned by the Core
 
 ## 🏷️ Trademark
 
-**Knot Tools™** is a trademark of Sébastien Audel. You may refer to the project in editorial, technical or comparative contexts. You may not use the mark in a way that suggests endorsement, partnership or origination by Knot Tools without written permission. The Knot logo and brand assets are reproduced from the official brand pack distributed with **Knot Core**.
+**Knot Tools®** is a trademark of Sébastien Audel. You may refer to the project in editorial, technical or comparative contexts. You may not use the mark in a way that suggests endorsement, partnership or origination by Knot Tools without written permission. The Knot logo and brand assets are reproduced from the official brand pack distributed with **Knot Core**.
 
 ## 📄 Licence
 
@@ -215,7 +215,7 @@ Release manifests for the Pro Pack are **Ed25519-signed** and pinned by the Core
 
 <div align="center">
 
-*Knot Tools™ — visual workflow automation for Dolibarr.*<br>
+*Knot Tools® — software suite: Knot Core, Knot Carpenter, Pro Pack, Migration.*<br>
 *Made with care, hosted nowhere by default.*
 
 <sub>Made with ❤️ &amp; Grind.</sub>
